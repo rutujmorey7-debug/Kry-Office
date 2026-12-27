@@ -1,0 +1,44 @@
+name: Windows build
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/windows.yml', 'scripts/**', 'windows/**', 'branding/**']
+permissions:
+  contents: write   # only used to publish build logs to the ci-logs branch
+jobs:
+  windows:
+    runs-on: windows-2022
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Qt 5.15.2
+        shell: bash
+        run: |
+          pip install aqtinstall pefile
+          python -m aqt install-qt windows desktop 5.15.2 win64_msvc2019_64 -O C:/Qt
+      - name: Build
+        shell: cmd
+        run: |
+          mkdir ci
+          call "C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Auxiliary\Build\vcvars64.bat"
+          set "PATH=C:\Qt\5.15.2\msvc2019_64\bin;%PATH%"
+          python scripts\build_windows.py D:\kry > ci\build.log 2>&1
+      - name: Start-up test
+        shell: pwsh
+        run: ./windows/smoke.ps1 -App D:\kry\KRYOFFICE -Out ci
+      - uses: actions/upload-artifact@v4
+        with:
+          name: KRYOFFICE-windows-x64-portable
+          path: D:/kry/KRYOFFICE
+      - name: Publish logs
+        if: always()
+        shell: bash
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p ci && cd ci
+          echo "run ${{ github.run_number }} commit ${{ github.sha }} status ${{ job.status }}" > status.txt
+          git init -q && git add -A
+          git -c user.name=ci -c user.email=ci@users.noreply.github.com commit -qm "logs"
+          git push -qf "https://x-access-token:${TOKEN}@github.com/${{ github.repository }}" HEAD:ci-logs
