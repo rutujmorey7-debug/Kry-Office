@@ -2,8 +2,11 @@
 param([string]$App, [string]$Out)
 Add-Type -AssemblyName System.Windows.Forms, System.Drawing
 New-Item -ItemType Directory -Force $Out | Out-Null
-foreach ($name in "KRYOFFICE", "KRY Writer") {
-  Start-Process -FilePath "$App\$name.exe" -WorkingDirectory $App
+$sample = (Resolve-Path "$PSScriptRoot\sample.pdf").Path
+foreach ($name in "KRYOFFICE", "KRY Writer", "KRY Sheets", "KRY Slides", "KRY PDF") {
+  $opt = @{ FilePath = "$App\$name.exe"; WorkingDirectory = $env:TEMP }
+  if ($name -eq "KRY PDF") { $opt.ArgumentList = "`"$sample`"" }
+  Start-Process @opt
   Start-Sleep -Seconds 45
   "== $name" | Add-Content "$Out\smoke.txt"
   Get-Process editors*, "KRY*" -ErrorAction SilentlyContinue |
