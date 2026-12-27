@@ -1,0 +1,40 @@
+name: Publish release
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/release.yml', 'release/VERSION']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  release:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publish the tested installer and upstream sources
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BUILD_SHA: 4eb1d5798cb504f1c963c5fdf4c3afd323a434d1   # commit whose installer passed the test
+        run: |
+          set -euo pipefail
+          TAG=$(cat release/VERSION)
+          RUN=$(gh run list -w windows.yml -c "$BUILD_SHA" -s success -L 1 --json databaseId -q '.[0].databaseId')
+          test -n "$RUN"
+          mkdir -p out src
+          gh run download "$RUN" -n kryoffice-setup -D out
+          test -f out/kryoffice-setup.exe
+          cp LICENSE 3DPARTYLICENSE out/
+          for r in desktop-apps desktop-sdk core sdkjs sdkjs-forms web-apps dictionaries core-fonts build_tools document-templates onlyoffice.github.io; do
+            ref="-b v10.0.0.169"
+            [ "$r" = onlyoffice.github.io ] && ref=""   # plugin repository has no version tags
+            git clone -q --depth 1 $ref --recurse-submodules --shallow-submodules "https://github.com/ONLYOFFICE/$r" "src/$r"
+            tar -C src --exclude=.git -czf "out/source-$r.tar.gz" "$r"
+            rm -rf "src/$r"
+          done
+          (cd out && sha256sum * > SHA256SUMS)
+          ls -l out
+          # draft first, so nothing is public until every file has uploaded
+          gh release create "$TAG" out/* --draft --target "$GITHUB_SHA" --title "KRYOFFICE ${TAG#v}" --notes-file release/notes.md
+          gh release edit "$TAG" --draft=false --latest
