@@ -17,3 +17,8 @@ Only the window program (`editors.exe`) and the launchers are built from source;
 editors come from the official 10.0.0 portable zip.
 The start-up test opens each app and takes a screenshot (published on the `ci-logs` branch).
 It does not test editing or saving.
+
+## Windows installer
+The same workflow builds `kryoffice-setup.exe` (artifact `kryoffice-setup`) from `installer/kryoffice.iss`.
+It installs to Program Files, adds Start menu shortcuts and the Visual C++ runtime, and can list
+KRYOFFICE under "Open with". Windows leaves the choice of default app to the user.

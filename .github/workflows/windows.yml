@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['.github/workflows/windows.yml', 'scripts/**', 'windows/**', 'branding/**']
+    paths: ['.github/workflows/windows.yml', 'scripts/**', 'windows/**', 'branding/**', 'installer/**']
 permissions:
   contents: write   # only used to publish build logs to the ci-logs branch
 jobs:
@@ -24,9 +24,31 @@ jobs:
           call "C:\Program Files\Microsoft Visual Studio\2022\Enterprise\VC\Auxiliary\Build\vcvars64.bat"
           set "PATH=C:\Qt\5.15.2\msvc2019_64\bin;%PATH%"
           python scripts\build_windows.py D:\kry > ci\build.log 2>&1
-      - name: Start-up test
+      - name: Make the installer
         shell: pwsh
-        run: ./windows/smoke.ps1 -App D:\kry\KRYOFFICE -Out ci
+        run: |
+          Invoke-WebRequest https://aka.ms/vs/17/release/vc_redist.x64.exe -OutFile D:\vc_redist.x64.exe
+          if ((Get-AuthenticodeSignature D:\vc_redist.x64.exe).Status -ne 'Valid') { throw 'vc_redist signature invalid' }
+          & "C:\Program Files (x86)\Inno Setup 6\ISCC.exe" /Qp /DStage=D:\kry\KRYOFFICE /DRedist=D:\vc_redist.x64.exe /OD:\kry\out installer\kryoffice.iss *> ci\installer.log
+          if ($LASTEXITCODE) { throw "ISCC failed" }
+      - name: Install, start and uninstall test
+        shell: pwsh
+        run: |
+          $p = Start-Process D:\kry\out\kryoffice-setup.exe -ArgumentList '/VERYSILENT','/SUPPRESSMSGBOXES','/NORESTART','/LOG=ci\install.log' -Wait -PassThru
+          $app = "$env:ProgramFiles\KRYOFFICE"
+          "install exit=$($p.ExitCode) exe=$(Test-Path "$app\KRYOFFICE.exe")" | Set-Content ci\setup-test.txt
+          "shortcuts: " + ((Get-ChildItem "$env:ProgramData\Microsoft\Windows\Start Menu\Programs\KRYOFFICE").BaseName -join ', ') | Add-Content ci\setup-test.txt
+          "docx progid: " + (Get-Item HKLM:\Software\Classes\.docx\OpenWithProgids).Property | Add-Content ci\setup-test.txt
+          ./windows/smoke.ps1 -App $app -Out ci
+          $u = Start-Process "$app\unins000.exe" -ArgumentList '/VERYSILENT','/SUPPRESSMSGBOXES','/NORESTART' -Wait -PassThru
+          Start-Sleep -Seconds 20
+          "uninstall exit=$($u.ExitCode) exe-left=$(Test-Path "$app\KRYOFFICE.exe")" | Add-Content ci\setup-test.txt
+          if ($p.ExitCode -or (Test-Path "$app\KRYOFFICE.exe")) { throw 'installer test failed' }
+      - uses: actions/upload-artifact@v4
+        with:
+          name: kryoffice-setup
+          path: D:/kry/out/kryoffice-setup.exe
+          compression-level: 0
       - uses: actions/upload-artifact@v4
         with:
           name: KRYOFFICE-windows-x64-portable
