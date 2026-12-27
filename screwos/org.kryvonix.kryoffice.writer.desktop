@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=KRY Writer
+Exec=kryoffice --new:word
+Icon=kryoffice-writer
+Categories=Office;
+Terminal=false

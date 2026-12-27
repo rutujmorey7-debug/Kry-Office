@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=KRY Sheets
+Exec=kryoffice --new:cell
+Icon=kryoffice-sheets
+Categories=Office;
+Terminal=false

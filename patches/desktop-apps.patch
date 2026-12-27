@@ -1,0 +1,264 @@
+diff --git a/win-linux/res/icons/app-icon_64.png b/win-linux/res/icons/app-icon_64.png
+index 5cde495..7f5b820 100644
+Binary files a/win-linux/res/icons/app-icon_64.png and b/win-linux/res/icons/app-icon_64.png differ
+diff --git a/win-linux/res/icons/desktopeditors.ico b/win-linux/res/icons/desktopeditors.ico
+index 4a7102d..0c68092 100644
+Binary files a/win-linux/res/icons/desktopeditors.ico and b/win-linux/res/icons/desktopeditors.ico differ
+diff --git a/win-linux/res/icons/logo.svg b/win-linux/res/icons/logo.svg
+index c345ac2..fc4b6b9 100644
+--- a/win-linux/res/icons/logo.svg
++++ b/win-linux/res/icons/logo.svg
+@@ -1,8 +1 @@
+-<svg width="85" height="20" viewBox="0 0 85 20" xmlns="http://www.w3.org/2000/svg">
+-  <g id="logo-dark" fill-rule="evenodd" fill="#444">
+-    <path d="M20.211 7.003C19.395 7.655 19 8.658 19 9.987s.395 2.332 1.21 3.009S21.947 14 23.026 14c1.053 0 2-.326 2.79-1.003.79-.652 1.184-1.655 1.184-2.984 0-1.354-.395-2.332-1.184-3.009S24.105 6 23.026 6 21 6.326 20.211 7.003zm1.053 4.991c-.342-.426-.526-1.078-.526-2.006 0-.903.184-1.555.526-1.956.368-.426.763-.702 1.184-.803h0c.105-.025.211-.05.289-.05.079-.025.158-.025.263-.025h0a1.03 1.03 0 0 1 .145.013l.145.013c.079 0 .184.025.289.05.421.1.816.376 1.158.803s.526 1.103.526 1.981-.184 1.555-.526 1.981-.737.702-1.158.803l-.052.013c-.081.02-.15.037-.237.037-.105.025-.184.025-.29.025-.04 0-.085-.006-.132-.013h0l-.132-.013c-.087 0-.156-.017-.237-.037h0 0l-.052-.013c-.421-.1-.816-.376-1.184-.803zM30.134 6H28v8h1.639V9.282l-.026-1.41h.026l.416.897L32.866 14H35V6h-1.639v4.718l.026 1.41h-.026l-.416-1.077L30.134 6zm6.186 0H38v6.641h3.5V14h-5.18V6zm5.687 0H40l3.161 4.744V14h1.732v-3.256L48 6h-1.842l-1.787 2.821-.275.538h-.055l-.275-.538L42.007 6zM48 9.987c0-1.329.395-2.332 1.211-2.984C50 6.326 50.947 6 52.026 6s2 .326 2.79 1.003S56 8.658 56 10.013c0 1.329-.395 2.332-1.184 2.984-.79.677-1.737 1.003-2.79 1.003-1.079 0-2-.326-2.816-1.003C48.421 12.32 48 11.317 48 9.987zm1.737 0c0 .928.184 1.58.526 2.006.368.426.737.702 1.184.803.105.025.21.05.289.05.039 0 .086.006.132.013l.132.013c.105 0 .184 0 .289-.025.087 0 .156-.017.237-.037l.038-.009.014-.003c.421-.1.816-.376 1.158-.803s.526-1.103.526-1.981-.184-1.555-.526-1.981-.737-.702-1.158-.803c-.105-.025-.21-.05-.289-.05-.053 0-.099-.006-.145-.013L52 7.154c-.105 0-.184 0-.263.025-.079 0-.184.025-.289.05-.421.1-.816.376-1.184.803-.342.401-.526 1.053-.526 1.956zM62 6h-4.63v8H59v-3.359h2.871V9.282H59V7.359h3V6zm1.37 0H68v1.359h-3v1.923h2.871v1.359H65V14h-1.63V6zm6.13 0v8h1.638V6H69.5zm9 .202v1.363c-.273-.101-.546-.177-.843-.227a5.79 5.79 0 0 0-.967-.076c-.818 0-1.438.252-1.884.782-.446.505-.669 1.161-.669 1.943 0 .757.198 1.388.62 1.893s1.016.782 1.785.782c.236 0 .471-.019.739-.04h0l.129-.01c.322-.05.645-.126.992-.278l.099 1.338c-.05.025-.124.05-.198.076l-.322.076a4.65 4.65 0 0 1-.446.08h0l-.297.046-.917.05h-.248c-.893-.05-1.711-.404-2.455-1.009-.744-.631-1.116-1.615-1.116-2.927 0-1.287.372-2.297 1.091-3.003S75.302 6 76.517 6l.868.025c.236.022.454.063.684.106l.109.02c.025.013.056.019.087.025a.35.35 0 0 1 .087.025c.015-.016.04-.012.074-.007.021.003.046.007.074.007zM85 6h-5v8h5v-1.256h-3.336v-2.231h2.885V9.256h-2.885v-2H85V6z"/><path opacity=".5" d="M1.605 12.508l4.958 2.318c.503.229 1.348.229 1.874 0l4.936-2.307 1.188.557c.525.252.525.641 0 .87l-6.169 2.883c-.48.229-1.325.229-1.828 0L.394 13.945c-.526-.252-.526-.641 0-.87l1.21-.568z"/><path opacity=".75" d="M1.555 8.985l5.008 2.341c.503.229 1.348.229 1.874 0l5.008-2.341 1.161.544c.526.252.526.641 0 .87l-6.169 2.883c-.526.252-1.371.252-1.874 0L.394 10.398c-.526-.252-.526-.641 0-.87l1.161-.543z"/><path d="M6.563 9.825L.394 6.942c-.526-.252-.526-.641 0-.87l6.169-2.883c.525-.252 1.371-.252 1.874 0l6.169 2.883c.525.252.525.641 0 .87L8.437 9.825c-.526.229-1.371.229-1.874 0z"/>
+-  </g>
+-  <g id="logo-light" fill-rule="evenodd" fill="#fff">
+-    <path d="M20.211 7.003C19.395 7.655 19 8.658 19 9.987s.395 2.332 1.21 3.009S21.947 14 23.026 14c1.053 0 2-.326 2.79-1.003.79-.652 1.184-1.655 1.184-2.984 0-1.354-.395-2.332-1.184-3.009S24.105 6 23.026 6 21 6.326 20.211 7.003zm1.053 4.991c-.342-.426-.526-1.078-.526-2.006 0-.903.184-1.555.526-1.956.368-.426.763-.702 1.184-.803h0c.105-.025.211-.05.289-.05.079-.025.158-.025.263-.025h0a1.03 1.03 0 0 1 .145.013l.145.013c.079 0 .184.025.289.05.421.1.816.376 1.158.803s.526 1.103.526 1.981-.184 1.555-.526 1.981-.737.702-1.158.803l-.052.013c-.081.02-.15.037-.237.037-.105.025-.184.025-.29.025-.04 0-.085-.006-.132-.013h0l-.132-.013c-.087 0-.156-.017-.237-.037h0 0l-.052-.013c-.421-.1-.816-.376-1.184-.803zM30.134 6H28v8h1.639V9.282l-.026-1.41h.026l.416.897L32.866 14H35V6h-1.639v4.718l.026 1.41h-.026l-.416-1.077L30.134 6zm6.186 0H38v6.641h3.5V14h-5.18V6zm5.687 0H40l3.161 4.744V14h1.732v-3.256L48 6h-1.842l-1.787 2.821-.275.538h-.055l-.275-.538L42.007 6zM48 9.987c0-1.329.395-2.332 1.211-2.984C50 6.326 50.947 6 52.026 6s2 .326 2.79 1.003S56 8.658 56 10.013c0 1.329-.395 2.332-1.184 2.984-.79.677-1.737 1.003-2.79 1.003-1.079 0-2-.326-2.816-1.003C48.421 12.32 48 11.317 48 9.987zm1.737 0c0 .928.184 1.58.526 2.006.368.426.737.702 1.184.803.105.025.21.05.289.05.039 0 .086.006.132.013l.132.013c.105 0 .184 0 .289-.025.087 0 .156-.017.237-.037l.038-.009.014-.003c.421-.1.816-.376 1.158-.803s.526-1.103.526-1.981-.184-1.555-.526-1.981-.737-.702-1.158-.803c-.105-.025-.21-.05-.289-.05-.053 0-.099-.006-.145-.013L52 7.154c-.105 0-.184 0-.263.025-.079 0-.184.025-.289.05-.421.1-.816.376-1.184.803-.342.401-.526 1.053-.526 1.956zM62 6h-4.63v8H59v-3.359h2.871V9.282H59V7.359h3V6zm1.37 0H68v1.359h-3v1.923h2.871v1.359H65V14h-1.63V6zm6.13 0v8h1.638V6H69.5zm9 .202v1.363c-.273-.101-.546-.177-.843-.227a5.79 5.79 0 0 0-.967-.076c-.818 0-1.438.252-1.884.782-.446.505-.669 1.161-.669 1.943 0 .757.198 1.388.62 1.893s1.016.782 1.785.782c.236 0 .471-.019.739-.04h0l.129-.01c.322-.05.645-.126.992-.278l.099 1.338c-.05.025-.124.05-.198.076l-.322.076a4.65 4.65 0 0 1-.446.08h0l-.297.046-.917.05h-.248c-.893-.05-1.711-.404-2.455-1.009-.744-.631-1.116-1.615-1.116-2.927 0-1.287.372-2.297 1.091-3.003S75.302 6 76.517 6l.868.025c.236.022.454.063.684.106l.109.02c.025.013.056.019.087.025a.35.35 0 0 1 .087.025c.015-.016.04-.012.074-.007.021.003.046.007.074.007zM85 6h-5v8h5v-1.256h-3.336v-2.231h2.885V9.256h-2.885v-2H85V6z"/><path opacity=".5" d="M1.605 12.508l4.958 2.318c.503.229 1.348.229 1.874 0l4.936-2.307 1.188.557c.525.252.525.641 0 .87l-6.169 2.883c-.48.229-1.325.229-1.828 0L.394 13.945c-.526-.252-.526-.641 0-.87l1.21-.568z"/><path opacity=".75" d="M1.555 8.985l5.008 2.341c.503.229 1.348.229 1.874 0l5.008-2.341 1.161.544c.526.252.526.641 0 .87l-6.169 2.883c-.526.252-1.371.252-1.874 0L.394 10.398c-.526-.252-.526-.641 0-.87l1.161-.543z"/><path d="M6.563 9.825L.394 6.942c-.526-.252-.526-.641 0-.87l6.169-2.883c.525-.252 1.371-.252 1.874 0l6.169 2.883c.525.252.525.641 0 .87L8.437 9.825c-.526.229-1.371.229-1.874 0z"/>
+-  </g>
+-</svg>
++<svg xmlns="http://www.w3.org/2000/svg" width="85" height="20" viewBox="0 0 85 20"><text x="0" y="15" font-family="DejaVu Sans" font-size="12" font-weight="bold" textLength="84" lengthAdjust="spacingAndGlyphs" fill="#14191C"><tspan fill="#FF6A38">KRY</tspan>OFFICE</text></svg>
+\ No newline at end of file
+diff --git a/win-linux/res/icons/logo_dark.png b/win-linux/res/icons/logo_dark.png
+index 445a2ad..68cab05 100644
+Binary files a/win-linux/res/icons/logo_dark.png and b/win-linux/res/icons/logo_dark.png differ
+diff --git a/win-linux/res/icons/logo_dark.svg b/win-linux/res/icons/logo_dark.svg
+index d322e44..c841f43 100644
+--- a/win-linux/res/icons/logo_dark.svg
++++ b/win-linux/res/icons/logo_dark.svg
+@@ -1,6 +1 @@
+-<svg xmlns="http://www.w3.org/2000/svg" width="85" height="20" fill="none" viewBox="0 0 85 20">
+-    <path fill="#fff" d="M20.211 7.003C19.395 7.655 19 8.658 19 9.987s.395 2.332 1.21 3.009S21.947 14 23.026 14c1.053 0 2-.326 2.79-1.003.79-.652 1.184-1.655 1.184-2.984 0-1.354-.395-2.332-1.184-3.009S24.105 6 23.026 6 21 6.326 20.211 7.003m1.053 4.991c-.342-.426-.526-1.078-.526-2.006 0-.903.184-1.555.526-1.956.368-.426.763-.702 1.184-.803.105-.025.211-.05.289-.05.079-.025.158-.025.263-.025q.073 0 .145.013l.145.013c.079 0 .184.025.289.05.421.1.816.376 1.158.803s.526 1.103.526 1.981-.184 1.555-.526 1.981-.737.702-1.158.803l-.052.013a1 1 0 0 1-.237.037c-.105.025-.184.025-.29.025a1 1 0 0 1-.132-.013l-.132-.013a1 1 0 0 1-.237-.037l-.052-.013c-.421-.1-.815-.376-1.183-.803M30.134 6H28v8h1.639V9.282l-.026-1.41h.026l.416.897L32.866 14H35V6h-1.639v4.718l.026 1.41h-.026l-.416-1.077zm6.186 0H38v6.641h3.5V14h-5.18zm5.687 0H40l3.161 4.744V14h1.732v-3.256L48 6h-1.842l-1.787 2.821-.275.538h-.055l-.275-.538zM48 9.987c0-1.329.395-2.332 1.211-2.984C50 6.326 50.947 6 52.026 6s2 .326 2.79 1.003S56 8.658 56 10.013c0 1.329-.395 2.332-1.184 2.984-.79.677-1.737 1.003-2.79 1.003-1.079 0-2-.326-2.816-1.003-.789-.677-1.21-1.68-1.21-3.01m1.737 0c0 .928.184 1.58.526 2.006.368.426.737.702 1.184.803.105.025.21.05.289.05.039 0 .086.006.132.013l.132.013c.105 0 .184 0 .289-.025a1 1 0 0 0 .237-.037l.038-.009.014-.003c.421-.1.816-.376 1.158-.803s.526-1.103.526-1.981-.184-1.555-.526-1.981-.737-.702-1.158-.803c-.105-.025-.21-.05-.289-.05a1 1 0 0 1-.145-.013L52 7.154c-.105 0-.184 0-.263.025-.079 0-.184.025-.289.05-.421.1-.816.376-1.184.803-.342.401-.526 1.053-.526 1.956zM62 6h-4.63v8H59v-3.359h2.871V9.282H59V7.359h3zm1.37 0H68v1.359h-3v1.923h2.871v1.359H65V14h-1.63zm6.13 0v8h1.638V6zm9 .202v1.363a4.6 4.6 0 0 0-.843-.227 6 6 0 0 0-.967-.076c-.818 0-1.438.252-1.884.782-.446.505-.669 1.161-.669 1.943 0 .757.198 1.388.62 1.893s1.016.782 1.785.782c.236 0 .471-.019.739-.04l.129-.01a4 4 0 0 0 .992-.278l.099 1.338c-.05.025-.124.05-.198.076l-.322.076q-.22.05-.446.08l-.297.046-.917.05h-.248c-.893-.05-1.711-.404-2.455-1.009-.744-.631-1.116-1.615-1.116-2.927 0-1.287.372-2.297 1.091-3.003S75.302 6 76.517 6l.868.025c.236.022.454.063.684.106l.109.02a.3.3 0 0 0 .087.025.4.4 0 0 1 .087.025c.015-.016.04-.012.074-.007q.032.006.074.008M85 6h-5v8h5v-1.256h-3.336v-2.231h2.885V9.256h-2.885v-2H85z"/>
+-    <path fill="#fff" fill-opacity=".5" d="m1.605 12.508 4.958 2.318c.503.229 1.348.229 1.874 0l4.936-2.307 1.188.557c.525.252.525.641 0 .87l-6.169 2.883c-.48.229-1.325.229-1.828 0l-6.17-2.884c-.526-.252-.526-.641 0-.87l1.21-.568z"/>
+-    <path fill="#fff" fill-opacity=".75" d="m1.555 8.985 5.008 2.341c.503.229 1.348.229 1.874 0l5.008-2.341 1.161.544c.526.252.526.641 0 .87l-6.169 2.883c-.526.252-1.371.252-1.874 0L.394 10.398c-.526-.252-.526-.641 0-.87z"/>
+-    <path fill="#fff" d="M6.563 9.825.394 6.942c-.526-.252-.526-.641 0-.87l6.169-2.883c.525-.252 1.371-.252 1.874 0l6.169 2.883c.525.252.525.641 0 .87L8.437 9.825c-.526.229-1.371.229-1.874 0"/>
+-</svg>
++<svg xmlns="http://www.w3.org/2000/svg" width="85" height="20" viewBox="0 0 85 20"><text x="0" y="15" font-family="DejaVu Sans" font-size="12" font-weight="bold" textLength="84" lengthAdjust="spacingAndGlyphs" fill="#F0EEE7"><tspan fill="#FF6A38">KRY</tspan>OFFICE</text></svg>
+\ No newline at end of file
+diff --git a/win-linux/res/icons/logo_dark@1.25x.png b/win-linux/res/icons/logo_dark@1.25x.png
+index cc8161f..52fe0c6 100644
+Binary files a/win-linux/res/icons/logo_dark@1.25x.png and b/win-linux/res/icons/logo_dark@1.25x.png differ
+diff --git a/win-linux/res/icons/logo_dark@1.5x.png b/win-linux/res/icons/logo_dark@1.5x.png
+index 414894c..77074df 100644
+Binary files a/win-linux/res/icons/logo_dark@1.5x.png and b/win-linux/res/icons/logo_dark@1.5x.png differ
+diff --git a/win-linux/res/icons/logo_dark@1.75x.png b/win-linux/res/icons/logo_dark@1.75x.png
+index 2201495..ccf9cdb 100644
+Binary files a/win-linux/res/icons/logo_dark@1.75x.png and b/win-linux/res/icons/logo_dark@1.75x.png differ
+diff --git a/win-linux/res/icons/logo_light.png b/win-linux/res/icons/logo_light.png
+index 7ee9754..2d6ef03 100644
+Binary files a/win-linux/res/icons/logo_light.png and b/win-linux/res/icons/logo_light.png differ
+diff --git a/win-linux/res/icons/logo_light.svg b/win-linux/res/icons/logo_light.svg
+index 0aed1a9..fc4b6b9 100644
+--- a/win-linux/res/icons/logo_light.svg
++++ b/win-linux/res/icons/logo_light.svg
+@@ -1,6 +1 @@
+-<svg xmlns="http://www.w3.org/2000/svg" width="85" height="20" fill="none" viewBox="0 0 85 20">
+-    <path fill="#444" d="M20.211 7.003C19.395 7.655 19 8.658 19 9.987s.395 2.332 1.21 3.009S21.947 14 23.026 14c1.053 0 2-.326 2.79-1.003.79-.652 1.184-1.655 1.184-2.984 0-1.354-.395-2.332-1.184-3.009S24.105 6 23.026 6 21 6.326 20.211 7.003m1.053 4.991c-.342-.426-.526-1.078-.526-2.006 0-.903.184-1.555.526-1.956.368-.426.763-.702 1.184-.803.105-.025.211-.05.289-.05.079-.025.158-.025.263-.025q.073 0 .145.013l.145.013c.079 0 .184.025.289.05.421.1.816.376 1.158.803s.526 1.103.526 1.981-.184 1.555-.526 1.981-.737.702-1.158.803l-.052.013a1 1 0 0 1-.237.037c-.105.025-.184.025-.29.025a1 1 0 0 1-.132-.013l-.132-.013a1 1 0 0 1-.237-.037l-.052-.013c-.421-.1-.815-.376-1.183-.803M30.134 6H28v8h1.639V9.282l-.026-1.41h.026l.416.897L32.866 14H35V6h-1.639v4.718l.026 1.41h-.026l-.416-1.077zm6.186 0H38v6.641h3.5V14h-5.18zm5.687 0H40l3.161 4.744V14h1.732v-3.256L48 6h-1.842l-1.787 2.821-.275.538h-.055l-.275-.538zM48 9.987c0-1.329.395-2.332 1.211-2.984C50 6.326 50.947 6 52.026 6s2 .326 2.79 1.003S56 8.658 56 10.013c0 1.329-.395 2.332-1.184 2.984-.79.677-1.737 1.003-2.79 1.003-1.079 0-2-.326-2.816-1.003-.789-.677-1.21-1.68-1.21-3.01m1.737 0c0 .928.184 1.58.526 2.006.368.426.737.702 1.184.803.105.025.21.05.289.05.039 0 .086.006.132.013l.132.013c.105 0 .184 0 .289-.025a1 1 0 0 0 .237-.037l.038-.009.014-.003c.421-.1.816-.376 1.158-.803s.526-1.103.526-1.981-.184-1.555-.526-1.981-.737-.702-1.158-.803c-.105-.025-.21-.05-.289-.05a1 1 0 0 1-.145-.013L52 7.154c-.105 0-.184 0-.263.025-.079 0-.184.025-.289.05-.421.1-.816.376-1.184.803-.342.401-.526 1.053-.526 1.956zM62 6h-4.63v8H59v-3.359h2.871V9.282H59V7.359h3zm1.37 0H68v1.359h-3v1.923h2.871v1.359H65V14h-1.63zm6.13 0v8h1.638V6zm9 .202v1.363a4.6 4.6 0 0 0-.843-.227 6 6 0 0 0-.967-.076c-.818 0-1.438.252-1.884.782-.446.505-.669 1.161-.669 1.943 0 .757.198 1.388.62 1.893s1.016.782 1.785.782c.236 0 .471-.019.739-.04l.129-.01a4 4 0 0 0 .992-.278l.099 1.338c-.05.025-.124.05-.198.076l-.322.076q-.22.05-.446.08l-.297.046-.917.05h-.248c-.893-.05-1.711-.404-2.455-1.009-.744-.631-1.116-1.615-1.116-2.927 0-1.287.372-2.297 1.091-3.003S75.302 6 76.517 6l.868.025c.236.022.454.063.684.106l.109.02a.3.3 0 0 0 .087.025.4.4 0 0 1 .087.025c.015-.016.04-.012.074-.007q.032.006.074.008M85 6h-5v8h5v-1.256h-3.336v-2.231h2.885V9.256h-2.885v-2H85z"/>
+-    <path fill="#444" fill-opacity=".5" d="m1.605 12.508 4.958 2.318c.503.229 1.348.229 1.874 0l4.936-2.307 1.188.557c.525.252.525.641 0 .87l-6.169 2.883c-.48.229-1.325.229-1.828 0l-6.17-2.884c-.526-.252-.526-.641 0-.87l1.21-.568z"/>
+-    <path fill="#444" fill-opacity=".75" d="m1.555 8.985 5.008 2.341c.503.229 1.348.229 1.874 0l5.008-2.341 1.161.544c.526.252.526.641 0 .87l-6.169 2.883c-.526.252-1.371.252-1.874 0L.394 10.398c-.526-.252-.526-.641 0-.87z"/>
+-    <path fill="#444" d="M6.563 9.825.394 6.942c-.526-.252-.526-.641 0-.87l6.169-2.883c.525-.252 1.371-.252 1.874 0l6.169 2.883c.525.252.525.641 0 .87L8.437 9.825c-.526.229-1.371.229-1.874 0"/>
+-</svg>
++<svg xmlns="http://www.w3.org/2000/svg" width="85" height="20" viewBox="0 0 85 20"><text x="0" y="15" font-family="DejaVu Sans" font-size="12" font-weight="bold" textLength="84" lengthAdjust="spacingAndGlyphs" fill="#14191C"><tspan fill="#FF6A38">KRY</tspan>OFFICE</text></svg>
+\ No newline at end of file
+diff --git a/win-linux/res/icons/logo_light@1.25x.png b/win-linux/res/icons/logo_light@1.25x.png
+index a9eb845..b57e62a 100644
+Binary files a/win-linux/res/icons/logo_light@1.25x.png and b/win-linux/res/icons/logo_light@1.25x.png differ
+diff --git a/win-linux/res/icons/logo_light@1.5x.png b/win-linux/res/icons/logo_light@1.5x.png
+index 9d4b72e..d723d3a 100644
+Binary files a/win-linux/res/icons/logo_light@1.5x.png and b/win-linux/res/icons/logo_light@1.5x.png differ
+diff --git a/win-linux/res/icons/logo_light@1.75x.png b/win-linux/res/icons/logo_light@1.75x.png
+index e3f1133..9592dda 100644
+Binary files a/win-linux/res/icons/logo_light@1.75x.png and b/win-linux/res/icons/logo_light@1.75x.png differ
+diff --git a/win-linux/res/styles/theme-night.json b/win-linux/res/styles/theme-night.json
+index 155d818..61822df 100644
+--- a/win-linux/res/styles/theme-night.json
++++ b/win-linux/res/styles/theme-night.json
+@@ -8,21 +8,21 @@
+         "brand-pdf": "#222222",
+         "brand-draw": "#222222",
+ 
+-        "window-background": "#383838",
++        "window-background": "#080A0B",
+         "window-border": "#616161",
+ 
+-        "border-control-focus": "#4a87e7",
++        "border-control-focus": "#FF6A38",
+ 
+-        "text-normal": "#d9d9d9",
+-        "text-pretty": "#d9d9d9",
++        "text-normal": "#F0EEE7",
++        "text-pretty": "#F0EEE7",
+         "text-inverse": "#444",
+ 
+-        "tool-button-background": "#404040",
++        "tool-button-background": "#14191C",
+         "tool-button-hover-background": "#555",
+         "tool-button-pressed-background": "#606060",
+         "tool-button-active-background": "#222",
+ 
+-        "download-widget-background": "#333",
++        "download-widget-background": "#14191C",
+         "download-widget-border": "#666666",
+         "download-item-hover-background": "#555",
+ 
+@@ -41,7 +41,7 @@
+ 
+         "download-scrollbar-handle": "#999999",
+ 
+-        "menu-background": "#333",
++        "menu-background": "#14191C",
+         "menu-border": "#666666",
+         "menu-item-hover-background": "#555",
+ 
+@@ -53,12 +53,12 @@
+ 
+         "tooltip-text": "#d2d2d2",
+         "tooltip-border": "#666666",
+-        "tooltip-background": "#333",
++        "tooltip-background": "#14191C",
+ 
+-        "tab-active-background": "#333",
+-        "tab-simple-active-background": "#222222",
++        "tab-active-background": "#14191C",
++        "tab-simple-active-background": "#14191C",
+         "tab-simple-active-text": "#fff",
+-        "tab-default-active-background": "#333",
++        "tab-default-active-background": "#14191C",
+         "tab-default-active-text": "#fff",
+         "tab-divider": "#505050",
+         "tab-close-hover-dark-background": "rgba(0,0,0,51)",
+diff --git a/win-linux/res/styles/theme-white.json b/win-linux/res/styles/theme-white.json
+index 840895a..5579764 100644
+--- a/win-linux/res/styles/theme-white.json
++++ b/win-linux/res/styles/theme-white.json
+@@ -11,7 +11,7 @@
+         "window-background": "#eaeaea",
+         "window-border": "#d9d9d9",
+ 
+-        "border-control-focus": "#4a87e7",
++        "border-control-focus": "#FF6A38",
+ 
+         "text-normal": "#444",
+         "text-pretty": "#fff",
+diff --git a/win-linux/src/cthemes.cpp b/win-linux/src/cthemes.cpp
+index c53caec..417839d 100644
+--- a/win-linux/src/cthemes.cpp
++++ b/win-linux/src/cthemes.cpp
+@@ -36,9 +36,11 @@
+ 
+ #include "cthemes.h"
+ #ifdef Q_OS_LINUX
++# undef signals
+ # include <gtk/gtk.h>
+ # include <gio/gio.h>
+ # include <glib.h>
++# define signals Q_SIGNALS
+ # include "cascapplicationmanagerwrapper.h"
+ #endif
+ #include "defines.h"
+diff --git a/win-linux/src/defines.h b/win-linux/src/defines.h
+index 5a1fcf0..5432cd0 100644
+--- a/win-linux/src/defines.h
++++ b/win-linux/src/defines.h
+@@ -42,12 +42,12 @@
+ #define reCmdLang           "--(keep)?lang[:|=](\\w{2,5})"
+ 
+ #define APP_NAME "DesktopEditors"
+-#define APP_TITLE "ONLYOFFICE"
++#define APP_TITLE "KRYOFFICE"
+ #ifdef __linux
+-# define APP_DATA_PATH "/onlyoffice/desktopeditors"
+-# define REG_GROUP_KEY "onlyoffice"
+-# define APP_MUTEX_NAME "asc:editors"
+-# define DESKTOP_FILE_NAME "onlyoffice-desktopeditors"
++# define APP_DATA_PATH "/kryvonix/kryoffice"
++# define REG_GROUP_KEY "kryvonix"
++# define APP_MUTEX_NAME "kry:editors"
++# define DESKTOP_FILE_NAME "org.kryvonix.kryoffice"
+ #else
+ # define APP_DATA_PATH "/ONLYOFFICE/DesktopEditors"
+ # define APP_REG_NAME  "ONLYOFFICE"
+@@ -56,7 +56,7 @@
+ # define APP_MUTEX_NAME "TEAMLAB"
+ #endif
+ 
+-#define WINDOW_NAME "ONLYOFFICE"
++#define WINDOW_NAME "KRYOFFICE"
+ #define WINDOW_TITLE WINDOW_NAME
+ #define WINDOW_CLASS_NAME L"DocEditorsWindowClass"
+ #define WINDOW_EDITOR_CLASS_NAME L"SingleWindowClass"
+@@ -64,12 +64,12 @@
+ #define APP_DEFAULT_LOCALE "en-US"
+ #define APP_DEFAULT_SYSTEM_LOCALE 1
+ #define APP_USER_MODEL_ID "ASC.Documents.5"
+-#define APP_SIMPLE_WINDOW_TITLE "ONLYOFFICE Editor"
++#define APP_SIMPLE_WINDOW_TITLE "KRYOFFICE Editor"
+ #define APP_PROTOCOL "oo-office"
+ #define FILE_PREFIX "onlyoffice_"
+ #define HTML_SCHEME "onlyoffice://plugin/"
+ 
+-#define URL_SITE                "http://www.onlyoffice.com"
++#define URL_SITE                "https://kryvonix.in"
+ #define URL_SIGNUP              "https://onlyoffice.com/registration.aspx?desktop=true"
+ 
+ #define GET_REGISTRY_USER(variable) \
+@@ -84,7 +84,7 @@
+ #define ACTIONPANEL_ACTIVATE    ACTIONPANEL_CONNECT + 1
+ 
+ #define URL_AGPL "https://www.gnu.org/licenses/agpl-3.0.en.html"
+-#define DOWNLOAD_PAGE "https://www.onlyoffice.com/en/download-desktop.aspx"
++#define DOWNLOAD_PAGE "https://kryvonix.in"
+ #define RELEASE_NOTES "https://github.com/ONLYOFFICE/DesktopEditors/blob/master/CHANGELOG.md"
+ 
+ // Enterprise addon (Business Source License)
+diff --git a/win-linux/src/prop/cmainwindowimpl.cpp b/win-linux/src/prop/cmainwindowimpl.cpp
+index ae2c016..059f162 100644
+--- a/win-linux/src/prop/cmainwindowimpl.cpp
++++ b/win-linux/src/prop/cmainwindowimpl.cpp
+@@ -155,7 +155,7 @@ void CMainWindowImpl::refreshAboutVersion()
+     _json_obj["appname"]    = ABOUT_PAGE_APP_NAME;
+ #else
+     // _json_obj["appname"]    = WINDOW_NAME;
+-    _json_obj["appname"]    = "ONLYOFFICE Desktop Editors";
++    _json_obj["appname"]    = "KRYOFFICE";
+ #endif
+     _json_obj["rights"]     = ABOUT_COPYRIGHT_STR;
+     _json_obj["link"]       = URL_SITE;
+diff --git a/win-linux/src/utils.cpp b/win-linux/src/utils.cpp
+index 5e530c9..32d5acd 100644
+--- a/win-linux/src/utils.cpp
++++ b/win-linux/src/utils.cpp
+@@ -36,6 +36,7 @@
+ #ifdef __linux__
+ # include "platform_linux/gtkutils.h"
+ #endif
++#include <QDesktopWidget>
+ #include "utils.h"
+ #include "defines.h"
+ #include <QSettings>
+diff --git a/win-linux/src/version.h b/win-linux/src/version.h
+index 5760968..aaaacfc 100644
+--- a/win-linux/src/version.h
++++ b/win-linux/src/version.h
+@@ -64,16 +64,16 @@
+ # define VER_PRODUCTVERSION_STR     VER_STRING_SHORT
+ #endif
+ 
+-#define VER_COMPANYNAME_STR         "Ascensio System SIA\0"
++#define VER_COMPANYNAME_STR         "KRYVONIX\0"
+ #define VER_LEGALCOPYRIGHT_STR      "© Ascensio System SIA " TO_STR(COPYRIGHT_YEAR) ". All rights reserved.\0"
+-#define VER_COMPANYDOMAIN_STR       "www.onlyoffice.com\0"
+-#define ABOUT_COPYRIGHT_STR         VER_LEGALCOPYRIGHT_STR
+-#define VER_FILEDESCRIPTION_STR     "ONLYOFFICE Desktop Editors\0"
++#define VER_COMPANYDOMAIN_STR       "kryvonix.in\0"
++#define ABOUT_COPYRIGHT_STR         "© Ascensio System SIA " TO_STR(COPYRIGHT_YEAR) ". Modified by KRYVONIX, December 2026, from ONLYOFFICE Desktop Editors. GNU AGPL v3. No warranty."
++#define VER_FILEDESCRIPTION_STR     "KRYOFFICE\0"
+ #define VER_INTERNALNAME_STR        "Desktop Editors\0"
+ #define VER_LEGALTRADEMARKS1_STR    "All Rights Reserved\0"
+ #define VER_LEGALTRADEMARKS2_STR    VER_LEGALTRADEMARKS1_STR
+ #define VER_ORIGINALFILENAME_STR    "documenteditor.exe\0"
+-#define VER_PRODUCTNAME_STR         "ONLYOFFICE\0"
++#define VER_PRODUCTNAME_STR         "KRYOFFICE\0"
+ 
+ #define VER_LANG_AND_CHARSET        "040904E4"
+ #define VER_LANG_ID                 0x0409

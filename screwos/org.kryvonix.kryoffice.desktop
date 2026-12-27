@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=KRYOFFICE
+GenericName=Office Suite
+Comment=Documents, spreadsheets, presentations and PDF
+Exec=kryoffice %U
+Icon=kryoffice
+Terminal=false
+StartupWMClass=DesktopEditors
+Categories=Office;WordProcessor;Spreadsheet;Presentation;
+MimeType=@MIME@

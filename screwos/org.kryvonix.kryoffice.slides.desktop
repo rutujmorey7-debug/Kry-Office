@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=KRY Slides
+Exec=kryoffice --new:slide
+Icon=kryoffice-slides
+Categories=Office;
+Terminal=false

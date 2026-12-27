@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=KRY PDF
+Exec=kryoffice %F
+Icon=kryoffice-pdf
+Categories=Office;
+Terminal=false
