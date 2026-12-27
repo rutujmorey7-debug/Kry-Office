@@ -1,0 +1,4 @@
+install exit=0 exe=True
+shortcuts: KRY PDF, KRY Sheets, KRY Slides, KRY Writer, KRYOFFICE
+docx progid: KRYOFFICE.writer
+uninstall exit=0 exe-left=False
