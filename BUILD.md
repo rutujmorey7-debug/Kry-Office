@@ -7,3 +7,13 @@
 
 Needs about 5 GB of disk. Output: work/kryoffice_10.0.0-1kry1_amd64.deb
 Install: screwos/install.sh work/kryoffice_10.0.0-1kry1_amd64.deb
+
+## Windows x64 (portable)
+Built by GitHub Actions (`.github/workflows/windows.yml`): Actions tab > latest "Windows build" run >
+Artifacts > `KRYOFFICE-windows-x64-portable`. Unzip and run `KRYOFFICE.exe`, `KRY Writer.exe`,
+`KRY Sheets.exe`, `KRY Slides.exe` or `KRY PDF.exe`. Keep all files together.
+The executables are not code-signed, and no installer is produced.
+Only the window program (`editors.exe`) and the launchers are built from source; engines and
+editors come from the official 10.0.0 portable zip.
+The start-up test opens each app and takes a screenshot (published on the `ci-logs` branch).
+It does not test editing or saving.
